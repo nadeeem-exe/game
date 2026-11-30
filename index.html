@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10110f">
+  <meta name="description" content="Enter the ring in a fictional Indian political boxing championship.">
+  <title>INDIA: POWER PUNCH — Political Boxing Championship</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Power Punch home">
+        <span class="brand-mark">PP</span>
+        <span>POWER<span class="brand-accent">PUNCH</span><small>POLITICAL BOXING CHAMPIONSHIP</small></span>
+      </a>
+      <div class="top-status"><button class="nav-link" id="settingsButton">SETTINGS <span>↗</span></button><span class="fiction-tag"><i></i> ALL MATCHES ARE FICTIONAL</span><button class="icon-button" id="soundToggle" aria-label="Toggle sound">♫ <span>SOUND ON</span></button></div>
+    </header>
+
+    <section class="view active" id="homeView">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> THE PEOPLE'S CHAMPIONSHIP</div>
+          <h1>MAKE YOUR<br><span class="outline-text">POINT.</span><br>THEN MAKE<br>YOUR <span class="orange-text">PUNCH.</span></h1>
+          <p>Big promises. Bigger punches. Step into a fictional, satirical boxing championship featuring stylized game personas of public figures.</p>
+          <button class="primary-button" id="startFight"><span>START FIGHT</span><b>↗</b></button>
+          <div class="hero-footnote"><span class="pulse-dot"></span> THE CROWD IS WAITING. ARE YOU?</div>
+        </div>
+        <div class="hero-art" aria-label="Illustration of fictionalized, stylized game characters boxing">
+          <div class="art-sun"></div><div class="art-ring"><div class="ring-rope rope-one"></div><div class="ring-rope rope-two"></div><div class="ring-rope rope-three"></div></div>
+          <div class="art-fighter fighter-left"><div class="f-hair"></div><div class="f-head"><i></i></div><div class="f-neck"></div><div class="f-body"><b></b></div><div class="f-arm arm-a"></div><div class="f-arm arm-b"></div><div class="f-glove glove-a"></div><div class="f-glove glove-b"></div><div class="f-leg leg-a"></div><div class="f-leg leg-b"></div></div>
+          <div class="art-fighter fighter-right"><div class="f-hair"></div><div class="f-head"><i></i></div><div class="f-neck"></div><div class="f-body"><b></b></div><div class="f-arm arm-a"></div><div class="f-arm arm-b"></div><div class="f-glove glove-a"></div><div class="f-glove glove-b"></div><div class="f-leg leg-a"></div><div class="f-leg leg-b"></div></div>
+          <div class="art-caption"><span>01 — NEW DELHI</span><b>THE DEBATE<br>ENDS HERE.</b></div>
+          <div class="art-stamp">ROUND<br><strong>01</strong></div>
+          <div class="art-sparks">✳</div>
+        </div>
+      </div>
+      <div class="home-bottom"><span>CHOOSE YOUR ARENA. CLAIM YOUR LEGACY.</span><div><i></i><i></i><i></i><i></i><i></i><b>01 / 06</b></div></div>
+      <nav class="mode-grid" aria-label="Game modes">
+        <button class="mode-card" data-mode="career"><span class="mode-number">01</span><span class="mode-icon">♛</span><span class="mode-name">CAREER MODE</span><span class="mode-desc">From local hopeful to national legend.</span><span class="mode-arrow">↗</span></button>
+        <button class="mode-card" data-mode="rivalry"><span class="mode-number">02</span><span class="mode-icon">⚡</span><span class="mode-name">ELECTION RIVALRY</span><span class="mode-desc">Win the bouts. Win the people's support.</span><span class="mode-arrow">↗</span></button>
+        <button class="mode-card" data-mode="quick"><span class="mode-number">03</span><span class="mode-icon">◉</span><span class="mode-name">QUICK FIGHT</span><span class="mode-desc">Pick a fighter. Settle it in the ring.</span><span class="mode-arrow">↗</span></button>
+        <button class="mode-card" data-mode="tournament"><span class="mode-number">04</span><span class="mode-icon">🏆</span><span class="mode-name">TOURNAMENT</span><span class="mode-desc">A 20-contender elimination championship.</span><span class="mode-arrow">↗</span></button>
+        <button class="mode-card" data-mode="multiplayer"><span class="mode-number">05</span><span class="mode-icon">♧</span><span class="mode-name">MULTIPLAYER</span><span class="mode-desc">Two players. One ring. Same keyboard.</span><span class="mode-arrow">↗</span></button>
+        <button class="mode-card" data-mode="select"><span class="mode-number">06</span><span class="mode-icon">◎</span><span class="mode-name">CHARACTER SELECT</span><span class="mode-desc">Browse all 20 fictionalized game personas.</span><span class="mode-arrow">↗</span></button>
+      </nav>
+      <div class="matchup-strip"><span>FICTIONAL MATCHUP SPOTLIGHTS</span><button data-matchup="0,5">MODI vs RAHUL GANDHI</button><button data-matchup="2,10">YOGI vs AKHILESH</button><button data-matchup="1,8">SHAH vs KEJRIWAL</button><button data-matchup="9,choose">MAMATA OPEN CHALLENGE</button><button data-matchup="12,13">NITISH vs TEJASHWI</button></div>
+      <div class="ticker"><span class="ticker-label">RINGSIDE REPORT</span><span id="tickerText">“I came here to listen to the people. Then I heard the bell.” — The Honourable Uppercut</span><span class="ticker-live"><i></i> LIVE FROM THE ARENA</span></div>
+    </section>
+
+    <section class="view" id="selectView">
+      <div class="section-heading">      <button class="back-button" data-back>← BACK</button><div><div class="eyebrow"><span class="eyebrow-line"></span> BUILD YOUR BILLION-POINT PLAN</div><h2>CHOOSE YOUR <span class="orange-text">CHAMPION.</span></h2><p class="mode-context" id="modeContext">ONE CONTENDER. ONE RING. MAKE IT COUNT.</p></div><span class="step-label">FIGHT SETUP <b>01 / 02</b></span></div>
+      <div class="select-layout">
+        <div class="roster-panel"><div class="panel-top"><span>THE CONTENDERS</span><span id="rosterCount">01 — 20</span></div><div class="fighter-roles"><button class="role-button active" data-role="player">PLAYER 1</button><button class="role-button" data-role="opponent">PLAYER 2 / OPPONENT</button></div><label class="sr-only" for="rosterSearch">Search contenders</label><input id="rosterSearch" class="roster-search" type="search" placeholder="SEARCH NAME OR PARTY"><div class="roster-list" id="rosterList"></div></div>
+        <div class="fighter-preview"><div class="preview-glow"></div><div class="preview-fighter" id="previewFighter"><div class="preview-head"><i class="preview-face-mark"></i><b class="preview-glasses"></b><span class="preview-hair-tail"></span></div><div class="preview-neck"></div><div class="preview-torso"><i class="preview-outfit-detail"></i></div><div class="preview-shorts"></div><div class="preview-arm pa-left"></div><div class="preview-arm pa-right"></div><div class="preview-glove pg-left"></div><div class="preview-glove pg-right"></div><div class="preview-leg pl-left"></div><div class="preview-leg pl-right"></div></div><span class="preview-label">YOUR CONTENDER</span><span class="preview-shadow"></span></div>
+        <div class="fighter-info"><div class="character-tag" id="fighterTag">INDEPENDENT CONTENDER</div><h3 id="fighterName">THE HONOURABLE UPPERCUT</h3><p class="fighter-quote" id="fighterQuote">Fictional in-game dialogue.</p><div class="style-row"><span>FIGHTING STYLE</span><b id="fighterStyle">PRESSURE FIGHTER</b></div><div class="style-row"><span>SIGNATURE MOVE</span><b id="fighterMove">DEMOCRACY COMBO</b></div><div class="stats" id="fighterStats"></div><div class="arena-select"><label for="arenaSelect">SELECT ARENA</label><select id="arenaSelect"><option>New Delhi National Arena</option><option>Mumbai Championship Stadium</option><option>Lucknow Political Arena</option><option>Kolkata People's Stadium</option><option>Patna Boxing Ground</option><option>Chennai Championship Arena</option></select></div><button class="primary-button full-button" id="enterRing"><span>ENTER THE RING</span><b>↗</b></button></div>
+      </div>
+      <div class="select-foot"><span>FICTIONALIZED GAME PERSONAS · NOT ENDORSEMENTS OR DEPICTIONS OF REAL EVENTS</span><span>STATS ARE GAMEPLAY BALANCE, NOT REAL-WORLD ASSESSMENTS</span></div>
+    </section>
+
+    <section class="view" id="gameView">
+      <div class="game-top"><button class="back-button" id="quitFight">← EXIT FIGHT</button><div class="arena-name" id="arenaName">NEW DELHI POLITICAL ARENA</div><div class="round-chip">ROUND <b id="roundNumber">01</b> <span>·</span> <b id="roundClock">60</b></div></div>
+      <div class="fight-stage"><canvas id="fightCanvas" aria-label="Live boxing match between two fictional fighters"></canvas>
+        <div class="fight-hud">
+          <div class="fighter-hud player-hud"><div class="hud-name" id="playerHudName"></div><div class="bar-label">STAMINA <span id="playerStaminaText">100</span></div><div class="hud-bar stamina-bar"><i id="playerStamina"></i></div><div class="bar-label">HEALTH / SUPPORT <span id="playerHealthText">100</span></div><div class="hud-bar health-bar"><i id="playerHealth"></i></div><div class="bar-label">SIGNATURE METER <span id="playerSpecialText">0</span></div><div class="hud-bar special-bar"><i id="playerSpecial"></i></div><div class="hud-party" id="playerHudStyle"></div></div>
+          <div class="vs-mark">VS</div>
+          <div class="fighter-hud opponent-hud"><div class="hud-name" id="opponentHudName"></div><div class="bar-label">STAMINA <span id="opponentStaminaText">100</span></div><div class="hud-bar stamina-bar"><i id="opponentStamina"></i></div><div class="bar-label">HEALTH / SUPPORT <span id="opponentHealthText">100</span></div><div class="hud-bar health-bar"><i id="opponentHealth"></i></div><div class="bar-label">SIGNATURE METER <span id="opponentSpecialText">0</span></div><div class="hud-bar special-bar"><i id="opponentSpecial"></i></div><div class="hud-party" id="opponentHudStyle"></div></div>
+        </div>
+        <div class="fight-announcement" id="announcement"><span>THE PEOPLE HAVE SPOKEN</span><b>FIGHT!</b><small>MAKE YOUR POINT IN THE RING</small></div>
+        <div class="commentary" id="commentary">“No filibustering in the ring!”</div>
+      </div>
+      <div class="fight-controls"><div class="control-hint"><span class="keycap">A</span><span class="keycap">D</span> MOVE <span class="hint-divider">|</span><span class="keycap">J</span> JAB <span class="keycap">K</span> CROSS <span class="keycap">L</span> HOOK <span class="keycap">I</span> UPPERCUT <span class="keycap">O</span> SIGNATURE <span class="hint-divider">|</span><span class="keycap">SPACE</span> BLOCK <span class="keycap">SHIFT</span> DODGE</div><div class="mobile-controls"><button data-action="jab">JAB</button><button data-action="cross">CROSS</button><button data-action="hook">HOOK</button><button data-action="uppercut">UPPERCUT</button><button data-action="special">SPECIAL</button><button data-action="block">BLOCK</button><button data-action="dodge">DODGE</button></div></div>
+      <div class="round-result" id="roundResult"><div class="result-card"><span class="eyebrow"><span class="eyebrow-line"></span> FINAL BELL</span><h2 id="resultTitle">VICTORY!</h2><p id="resultCopy"></p><div class="result-actions"><button class="secondary-button" id="rematchButton">REMATCH</button><button class="primary-button" id="nextTournamentBout" hidden><span>NEXT BOUT</span><b>↗</b></button><button class="primary-button" id="resultHome"><span>BACK TO MENU</span><b>↗</b></button></div></div></div>
+    </section>
+
+    <section class="view" id="settingsView">
+      <div class="section-heading"><button class="back-button" data-back>← BACK</button><div><div class="eyebrow"><span class="eyebrow-line"></span> MAKE YOURSELF AT HOME</div><h2>GAME <span class="orange-text">SETTINGS.</span></h2></div></div>
+      <div class="settings-card"><div class="setting-row"><div><b>COMMENTARY</b><span>Let the fictional ringside announcer call the action.</span></div><button class="toggle active" data-setting="commentary" aria-pressed="true"><i></i></button></div><div class="setting-row"><div><b>SCREEN SHAKE</b><span>Extra impact on clean hits and knockdowns.</span></div><button class="toggle active" data-setting="shake" aria-pressed="true"><i></i></button></div><div class="setting-row"><div><b>DIFFICULTY</b><span>Adjust your opponent's ringside resolve.</span></div><select id="difficultySelect"><option value="easy">ROOKIE</option><option value="normal" selected>CONTENDER</option><option value="hard">CHAMPION</option></select></div><div class="setting-note">Political figures appear only as fictional, stylized game personas. This game does not depict real events or imply endorsement. Stats and dialogue are invented for play. Browser prototype: online matchmaking, persistent profiles and production 3D assets are not included.</div></div>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
